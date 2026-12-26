@@ -31,4 +31,4 @@ I tuned a random forest's decision threshold to reduce false positives. On the t
 
 ## More projects
 
-[PharmAI research search](https://github.com/PranavGitJeyan/pharmai-research-assistant) · [AI travel planner](https://github.com/PranavGitJeyan/ai-travel-planner) · [Python fundamentals](https://github.com/PranavGitJeyan/python-fundamentals) · [Merchant margin calculator](https://github.com/PranavGitJeyan/merchant-margin-calculator)
+[PharmAI research search](https://github.com/PranavGitJeyan/pharmai-research-assistant) · [AI travel planner](https://github.com/PranavGitJeyan/ai-travel-planner) · [Python fundamentals](https://github.com/PranavGitJeyan/python-fundamentals)
